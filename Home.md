@@ -4,14 +4,14 @@ Description
 twitint is a twitter bot capable of several different features. twitint needs a twitter application because it access directly to the twitter api server, so please notice that you need to create your twitter application before using twitint.
 Once your twitter application is ready you must create your config file in the format below:
 
-`[access]
+[access]
 access_token = your access token here
 
 access_token_secret = your access token secret here
 
 consumer_key = your consumer key here
 
-consumer_secret = your consumer secret here`
+consumer_secret = your consumer secret here
 
 
 twitint will basically search for hastags or keywords from public tweets and it will perform some additional actions configured via the options. Let's have a look at the options:
