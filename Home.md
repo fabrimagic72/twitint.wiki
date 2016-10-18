@@ -48,10 +48,19 @@ This command line will look for hastag #twitint on all public tweets and then sa
 
 `python twitint.py -v -s "#twitint" -c ./config.txt -o ./logfile.txt --notweet`
 
-This command line will look for hastag #twitint on all public tweets and then save the output to logfile.txt excluding the content of the tweet. Only information about user id and user screen name will be saved
+This command will look for hastag #twitint on all public tweets and then save the output to logfile.txt excluding the content of the tweet. Only information about user id and user screen name will be saved
 
 `python twitint.py -v -s "#twitint" -c ./config.txt -o ./logfile.txt --userid`
 
-This command line will look for hastag #twitint on all public tweets and then save a direct link to the user's timeline page using the userid format. This is very useful if you just have to create a list of users creating tweets with a certain hastag or keyword
+This command will look for hastag #twitint on all public tweets and then save a direct link to the user's timeline page using the userid format. This is very useful if you just have to create a list of users creating tweets with a certain hastag or keyword
+
+`python twitint.py -v -s "#twitint" -c ./config.txt --follow`
+
+This command This command will look for hastag #twitint on all public tweets and then automatically follow each user creating tweets matching selected criteria
+
+`python twitint.py -v -s "#twitint" -c ./config.txt --block"
+
+This command This command will look for hastag #twitint on all public tweets and then automatically block each user creating tweets matching selected criteria
+
 
 
