@@ -17,27 +17,27 @@ Once your twitter application is ready you must create your config file in the f
 
 twitint will basically search for hastags or keywords from public tweets and it will perform some additional actions configured via the options. Let's have a look at the options:
 
--h, --help                           Show help message and exit
+    -h, --help                           Show help message and exit
 
--v, --verbose                        Enable verbose output (higly recommended)
+    -v, --verbose                        Enable verbose output (higly recommended)
 
--s <string>, --string <string        Specify a search string. It can be a hashtag or keyword.
+    -s <string>, --string <string>       Specify a search string. It can be a hashtag or keyword.
 
--r, --rate                           Print rate limit status (JSON)
+    -r, --rate                           Print rate limit status (JSON)
 
--c <file>, --config <file>           Use configuration file. Specify full path
+    -c <file>, --config <file>           Use configuration file. Specify full path
 
--f, --follow                         Every time a tweet matching selected criteria is found, then automatically follow the originating user
+    -f, --follow                         Every time a tweet matching selected criteria is found, then automatically follow the originating user
 
--b, --block                          Every time a tweet matching selected criteria is found, then automatically block the originating user
+    -b, --block                          Every time a tweet matching selected criteria is found, then automatically block the originating user
 
--r, --report                         Every time a tweet matching selected criteria is found, then automatically report the originating user as spam
+    -r, --report                         Every time a tweet matching selected criteria is found, then automatically report the originating user as spam
 
--o <file>, --output <file>           Save logs to log file. Specify full path
+    -o <file>, --output <file>           Save logs to log file. Specify full path
 
--n, --notweet                        Do not save tweets on log file to prevent encoding issues
+    -n, --notweet                        Do not save tweets on log file to prevent encoding issues
 
--u, --userid                         Save only user ID on logfile, creating a direct link to user timeline
+    -u, --userid                         Save only user ID on logfile, creating a direct link to user timeline
 
 
 Examples
