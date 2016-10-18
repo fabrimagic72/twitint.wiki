@@ -6,13 +6,13 @@ Once your twitter application is ready you must create your config file in the f
 
     [access]
 
-    access_token = your access token here
+    access_token = <your access token here>
 
-    access_token_secret = your access token secret here
+    access_token_secret = <your access token secret here>
 
-    consumer_key = your consumer key here
+    consumer_key = <your consumer key here>
 
-    consumer_secret = your consumer secret here
+    consumer_secret = <your consumer secret here>
 
 
 twitint will basically search for hastags or keywords from public tweets and it will perform some additional actions configured via the options. Let's have a look at the options:
