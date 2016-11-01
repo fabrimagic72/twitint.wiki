@@ -1,5 +1,7 @@
 Welcome to the twitint wiki!
 
+Note: Twitint uses tweepy. If you do not have tweepy installed please do it before using twitint
+
 Description
 twitint is a twitter bot capable of several different features. twitint needs a twitter application because it access directly to the twitter api server, so please notice that you need to create your twitter application before using twitint.
 Once your twitter application is ready you must create your config file in the format below:
